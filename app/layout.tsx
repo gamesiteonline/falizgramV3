@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -8,7 +7,7 @@ const geistSans = Geist({
 });
 
 const geistMono = Geist_Mono({
-  variable: "--font-geoist-mono",
+  variable: "--font-geist-mono",
   subsets: ["latin"],
 });
 
@@ -38,19 +37,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </div>
 
             <nav className="hidden md:flex items-center gap-8">
-              <a href="/" className={window.location.pathname === '/' ? 'text-white' : 'text-zinc-400 hover:text-purple-400 transition-colors'}>
+              <a href="/" className="bg-purple-600 text-white">
                 Home
               </a>
-              <a href="/stream" className={window.location.pathname === '/stream' ? 'text-white' : 'text-zinc-400 hover:text-purple-400 transition-colors'>
+              <a href="/stream" className="bg-purple-600 text-white">
                 Stream
               </a>
-              <a href="/chat" className={window.location.pathname === '/chat' ? 'text-white' : 'text-zinc-400 hover:text-purple-400 transition-colors'>
+              <a href="/chat" className="bg-purple-600 text-white">
                 Chat
               </a>
-              <a href="/profile" className={window.location.pathname === '/profile' ? 'text-white' : 'text-zinc-400 hover:text-purple-400 transition-colors'>
+              <a href="/profile" className="bg-purple-600 text-white">
                 Profile
               </a>
-              <a href="/profile-onboarding" className={window.location.pathname === '/profile-onboarding' ? 'text-white' : 'text-zinc-400 hover:text-purple-400 transition-colors'>
+              <a href="/profile-onboarding" className="bg-purple-600 text-white">
                 Complete Profile
               </a>
             </nav>
@@ -63,7 +62,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 className="rounded-full bg-gray-800/50 p-2 hover:bg-gray-800/80 transition-colors"
                 aria-label="Profile"
               >
-                <svg className="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                <svg
+                  className="h-5 w-5"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
                   <path d="M20 21v2h-2v-2a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v2H4v-2a2 2 0 0 0-2-2v2H2v2a2 2 0 0 0 2 2zm0 1h2v2h-2v-2zm0 4h2v2h-2v-2zm-2-6a2 2 0 1 1 0-4 2 2 0 0 1 0 4zM6 10a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H8v-2zm4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm3.5-3.07l-1.46 2H9.08l-1.46-2H5zm13.06 1.83l-1.46 2H15.94l-1.46-2H18z"/>
                 </svg>
               </button>

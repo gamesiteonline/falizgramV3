@@ -1,5 +1,7 @@
+"use client";
+
 import { useState, useEffect } from "react";
-import { supabase } from "../lib/supabase";
+import { supabase } from "../../lib/supabase";
 
 export default function StreamPage() {
   const [streams, setStreams] = useState([]);
@@ -26,15 +28,15 @@ export default function StreamPage() {
   };
 
   return (
-    <min-h-screen>
-      <div className="min-h-screen bg-gray-900 p-4">
-        <div className="max-w-2xl mx-auto">
-          <h1 className="text-2xl font-bold text-purple-600 mb-6">Live Streams</h1>
-          
+    <div className="min-h-screen bg-gray-900 p-4">
+      <h1 className="text-2xl font-bold text-purple-600 mb-6">Live Streams</h1>
+
+      <div className="max-w-2xl mx-auto">
+        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {loading ? (
             <p className="text-zinc-400 text-lg">Loading streams...</p>
           ) : (
-            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            <div>
               {streams.map((stream) => (
                 <div key={stream.id} className="rounded-lg bg-purple-900/50 p-4 hover:bg-purple-900/60 transition-colors">
                   <div className="h-40 bg-purple-800/50 rounded-md overflow-hidden mb-4">
@@ -59,20 +61,22 @@ export default function StreamPage() {
               ))}
             </div>
           )}
-          <div className="mt-6">
-            <button
-              className="rounded-lg bg-purple-600 px-4 py-2 text-white font-medium hover:bg-purple-700 transition-colors"
-              onClick={() => alert('Go Live')}
-            >
-              Go Live
-            </button>
-            <button
-              className="rounded-lg border border-purple-500 px-4 py-2 text-purple-600 font-medium hover:bg-purple-500 transition-colors"
-            >
-              Browse All
-            </button>
-          </div>
         </div>
-      </min-h-screen>
-    );
-  }
+      </div>
+
+      <div className="mt-6">
+        <button
+          className="rounded-lg bg-purple-600 px-4 py-2 text-white font-medium hover:bg-purple-700 transition-colors"
+          onClick={() => alert('Go Live')}
+        >
+          Go Live
+        </button>
+        <button
+          className="rounded-lg border border-purple-500 px-4 py-2 text-purple-600 font-medium hover:bg-purple-500 transition-colors"
+        >
+          Browse All
+        </button>
+      </div>
+    </div>
+  );
+}

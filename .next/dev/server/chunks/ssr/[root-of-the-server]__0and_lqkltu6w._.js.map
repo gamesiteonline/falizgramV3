@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 16, "column": 0}, "map": {"version":3,"sources":["file:///home/groyne/Desktop/falizgram/fahadfaliz/app/page.tsx"],"sourcesContent":["export default function Home() {\n  return (\n    <div className=\"min-h-screen bg-gray-900 flex items-center justify-center\">\n      <div className=\"text-center\">\n        <h1 className=\"text-3xl font-bold text-purple-600\">faligram</h1>\n        <p className=\"text-zinc-400 text-lg\">Social media app with verification badges</p>\n        <div className=\"mt-8\">\n          <a href=\"/login\" className=\"rounded-lg bg-purple-600 px-6 py-3 text-white font-medium hover:bg-purple-700 transition-colors\">\n            Get Started\n          </a>\n        </div>\n      </div>\n    </div>\n  )\n}\n"],"names":["Home","className","href"],"mappings":";;;;;;AAAe,SAASA;IACtB,qBACE,8OAAC;QAAIC,WAAU;kBACb,cAAA,8OAAC;YAAIA,WAAU;;8BACb,8OAAC;oBAAGA,WAAU;8BAAqC;;;;;;8BACnD,8OAAC;oBAAEA,WAAU;8BAAwB;;;;;;8BACrC,8OAAC;oBAAIA,WAAU;8BACb,cAAA,8OAAC;wBAAEC,MAAK;wBAASD,WAAU;kCAAkG;;;;;;;;;;;;;;;;;;;;;;AAOvI"}}]
+}
