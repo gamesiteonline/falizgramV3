@@ -81,7 +81,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="border-t border-purple-600/20 py-4 mt-auto text-sm text-zinc-500">
           <div className="max-w-7xl mx-auto px-4">
             <p className="text-center">
-              © 2026 faligram • Built with Next.js
+              © 2026 faligram • Built with Next.js (v3 fixes)
             </p>
           </div>
         </footer>
